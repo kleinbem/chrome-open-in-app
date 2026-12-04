@@ -21,7 +21,7 @@
   "author": "kleinbem",
   "license": "MIT",
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
-    "eslint": "^10.15.0"
+    "@types/chrome": "^0.3.8",
+    "eslint": "^10.16.0"
   }
 }
