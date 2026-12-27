@@ -20,6 +20,9 @@ import {
 } from '../utils/matcher.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
+  if (typeof chrome === 'undefined' || !chrome.runtime || !chrome.tabs) {
+    return;
+  }
   // Navigation elements
   const btnOpenFullTab = document.getElementById('btn-open-full-tab');
   const navTabsBtn = document.getElementById('nav-tabs-btn');

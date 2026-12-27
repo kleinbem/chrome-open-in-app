@@ -21,7 +21,7 @@ flowchart LR
 | `manifest.json` | Manifest V3 extension declaration (`tabs`, `storage`, `contextMenus`, `management`, `nativeMessaging`). | `manifest.json` |
 | `background.js`, `background/` | Ephemeral MV3 service worker handling shortcuts, context menus, badge updates, PWA caching, and throttled tab detachment. | `background.js`, `background/` |
 | `utils/` | Pure, browser-free domain normalization, URL protocol filtering, tab matching, and window/app grouping logic. | `utils/matcher.js`, `utils/window-matcher.js` |
-| `popup/` | Extension popup UI constructed via safe DOM helpers (`document.createElement` + `textContent`). | `popup/popup.html`, `popup/popup.js`, `popup/dom.js`, `popup/tab-list.js`, `popup/settings-view.js` |
+| `popup/` | Extension popup UI constructed via safe DOM helpers (`document.createElement` + `textContent`) and modular stylesheets (`layout.css`, `tabs.css`, `settings.css` imported via `popup.css`). | `popup/popup.html`, `popup/popup.js`, `popup/dom.js`, `popup/tab-list.js`, `popup/settings-view.js`, `popup/popup.css` |
 | `host/` | Go native messaging host (`com.kleinbem.open_in_app`) enumerating and launching installed desktop PWAs. | `host/pwa.go` |
 | `scripts/` | Extension packaging (`scripts/package.py`), static/manifest checks (`scripts/check.mjs`), and native host installer (`scripts/host/install.sh`). | `scripts/check.mjs`, `scripts/package.py`, `scripts/host/install.sh` |
 | `tests/` | Node 22 native unit and security test suite (`npm test`). | `tests/matcher.test.js` |
