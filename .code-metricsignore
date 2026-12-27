@@ -1,0 +1,3 @@
+# Static icon assets and lockfiles excluded from code-metrics hotspots
+icons/
+package-lock.json
